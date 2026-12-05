@@ -1807,8 +1807,8 @@ packages:
     resolution: {integrity: sha512-b6suED+5/3rTpUBdG1gupIl8MPFCAMA0QXwmljLhvCUKcUvdE4gWky9zpuGCcXHOsz4J9wPGNWq6OKpmIzz3hQ==}
     hasBin: true
 
-  flatted@3.6.0:
-    resolution: {integrity: sha512-1Szo+c/GCm/cKBovrfT0Wpqw7fiqZg/xzlZtLtvWlYyvT4zUGZTS8Qo3sXPQ0nWqMg3N4nEFL2Ukzrjnsopwbg==}
+  flatted@3.6.1:
+    resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
 
   follow-redirects@1.16.3:
     resolution: {integrity: sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==}
@@ -3240,8 +3240,8 @@ packages:
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
-  tapable@2.3.4:
-    resolution: {integrity: sha512-NHFiWnAbMJxNNpBwiO7jJVGDuqMxT9/oV8v57RR+fgBQShkJil5inGD8/xWy0hjLyHQyX1tu27QANhlz3KBqCg==}
+  tapable@2.3.5:
+    resolution: {integrity: sha512-d3v8XoKcB6f2Ez2phHYI8ywkzkSoApnmrgnEkd9JWSZAaWpUI9xWYJFpe1Qorw+iUCnPGAXSZzCQXxmsMib8IA==}
     engines: {node: '>=6'}
 
   terser-webpack-plugin@5.6.1:
@@ -4008,7 +4008,7 @@ snapshots:
   '@types/webpack@5.28.5(postcss@8.5.34)(webpack-cli@6.0.1)':
     dependencies:
       '@types/node': 26.6.11
-      tapable: 2.3.4
+      tapable: 2.3.5
       webpack: 5.113.0(postcss@8.5.34)(webpack-cli@6.0.1)
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -5040,7 +5040,7 @@ snapshots:
   enhanced-resolve@5.27.2:
     dependencies:
       graceful-fs: 4.2.12
-      tapable: 2.3.4
+      tapable: 2.3.5
 
   entities@1.1.2: {}
 
@@ -5264,7 +5264,7 @@ snapshots:
     dependencies:
       '@types/eslint': 9.6.1
       eslint: 9.39.5(jiti@2.7.0)
-      flatted: 3.6.0
+      flatted: 3.6.1
       jest-worker: 29.7.0
       micromatch: 4.0.8
       normalize-path: 3.0.0
@@ -5388,14 +5388,14 @@ snapshots:
 
   flat-cache@4.0.1:
     dependencies:
-      flatted: 3.6.0
+      flatted: 3.6.1
       keyv: 4.5.4
 
   flat-util@1.1.11: {}
 
   flat@5.0.2: {}
 
-  flatted@3.6.0: {}
+  flatted@3.6.1: {}
 
   follow-redirects@1.16.3: {}
 
@@ -5605,7 +5605,7 @@ snapshots:
       html-minifier-terser: 6.1.0
       lodash: 4.18.1
       pretty-error: 4.0.0
-      tapable: 2.3.4
+      tapable: 2.3.5
     optionalDependencies:
       webpack: 5.113.0(postcss@8.5.34)(webpack-cli@6.0.1)
 
@@ -6104,7 +6104,7 @@ snapshots:
   mini-css-extract-plugin@2.10.2(webpack@5.113.0):
     dependencies:
       schema-utils: 4.8.6(webpack@5.113.0)
-      tapable: 2.3.4
+      tapable: 2.3.5
       webpack: 5.113.0(postcss@8.5.34)(webpack-cli@6.0.1)
 
   minimatch@11.0.10:
@@ -6829,7 +6829,7 @@ snapshots:
 
   tailwindcss@4.3.5: {}
 
-  tapable@2.3.4: {}
+  tapable@2.3.5: {}
 
   terser-webpack-plugin@5.6.1(postcss@8.5.34)(webpack@5.113.0):
     dependencies:
@@ -6901,7 +6901,7 @@ snapshots:
     dependencies:
       chalk: 4.1.2
       enhanced-resolve: 5.27.2
-      tapable: 2.3.4
+      tapable: 2.3.5
       tsconfig-paths: 4.2.0
 
   tsconfig-paths@4.2.0:
@@ -7160,7 +7160,7 @@ snapshots:
       mime-db: 1.54.0
       minimizer-webpack-plugin: 5.14.1(postcss@8.5.34)(webpack@5.113.0)
       schema-utils: 4.8.6(webpack@5.113.0)
-      tapable: 2.3.4
+      tapable: 2.3.5
       watchpack: 2.6.4
       webpack-sources: 3.7.1
     optionalDependencies:
